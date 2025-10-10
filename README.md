@@ -1,11 +1,10 @@
-<!-- Encabezado centrado con estilo elegante -->
-<h1 align="center">👋 ¡Hola, soy Tomás González!</h1>
-<h3 align="center">Estudiante de Desarrollo Full Stack | Apasionado por la Ciberseguridad y el Hacking Ético</h3>
+<!-- Encabezado centrado -->
+<h1 align="center">👋 ¡Hola, soy Tomás González Restrepo!</h1>
+<h3 align="center">Estudiante Full Stack • Apasionado por la Ciberseguridad y el Hacking Ético</h3>
 
 ---
 
 ### 🌱 Sobre mí
-
 💡 Soy un estudiante en constante aprendizaje, combinando el mundo del **desarrollo web full stack** con el de la **ciberseguridad**.  
 🔍 Me interesa comprender tanto la creación como la protección de los sistemas.  
 🚀 Actualmente estoy aprendiendo **Python**, **JavaScript**, **bases de datos**, y conceptos avanzados de **redes y seguridad informática**.  
@@ -17,7 +16,7 @@
 
 #### 💻 Desarrollo y programación
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,sqlite,mysql,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,mysql,sqlite,git,github,vscode,linux" />
 </p>
 
 #### 🔒 Ciberseguridad
@@ -31,12 +30,12 @@
 
 ### 📈 Mis estadísticas de GitHub
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tu-usuario&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tu-usuario&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=TomasGonzalezRpo&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TomasGonzalezRpo&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tu-usuario&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img src="https://streak-stats.demolab.com?user=TomasGonzalezRpo&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
 
 ---
@@ -53,9 +52,6 @@
 
 ---
 
-### ✨ Frase que me inspira
-> *“Dominar la tecnología no es solo saber construir, sino entender cómo proteger lo que construyes.”*
-
----
+> *“Dominar la tecnología no es solo saber construir, sino saber proteger lo que construyes.”*
 
 <h4 align="center">⚙️ Aprendiendo. Creando. Protegiendo.</h4>
