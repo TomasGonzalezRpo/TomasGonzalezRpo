@@ -17,7 +17,7 @@
 
 #### 💻 Desarrollo y programación
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,sqlite,mysql,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,sqlite,mysql,git,github,vscode,linux" />
 </p>
 
 #### 🔒 Ciberseguridad
