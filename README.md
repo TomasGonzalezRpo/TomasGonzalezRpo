@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Tonmás
+# 👋 Hola, soy [Tu Nombre]
 
 <div align="center">
   
@@ -53,9 +53,11 @@ const developer = {
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tu-usuario&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
+  <img src="https://github-readme-stats.vercel.app/api?username=tu-usuario&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
   
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tu-usuario&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tu-usuario&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tu-usuario&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
   
 </div>
 
@@ -91,6 +93,6 @@ Siempre estoy abierto a colaborar en proyectos interesantes o simplemente conver
   
   **¿Te gusta lo que hago? ¡Dale una ⭐ a mis repositorios!**
   
-  ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=tu-usuario.tu-usuario)
+  <img src="https://komarev.com/ghpvc/?username=tu-usuario&color=blueviolet&style=flat-square&label=Visitas+al+perfil" alt="Visitor Count" />
   
 </div>
