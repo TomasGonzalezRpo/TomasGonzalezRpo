@@ -1,57 +1,22 @@
-<!-- Encabezado centrado -->
-<h1 align="center">👋 ¡Hola, soy Tomás González Restrepo!</h1>
-<h3 align="center">Estudiante Full Stack • Apasionado por la Ciberseguridad y el Hacking Ético</h3>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/today-mobile.svg">
+  <img src="assets/today.svg" width="100%" alt="Tomás González Restrepo, developer moving into ethical hacking">
+</picture>
 
----
+I build web apps and I'm learning how to break them, so I can make them safer. Based in Medellín, open to junior roles.
 
-### 🌱 Sobre mí
-💡 Soy un estudiante en constante aprendizaje, combinando el mundo del **desarrollo web full stack** con el de la **ciberseguridad**.  
-🔍 Me interesa comprender tanto la creación como la protección de los sistemas.  
-🚀 Actualmente estoy aprendiendo **Python**, **JavaScript**, **bases de datos**, y conceptos avanzados de **redes y seguridad informática**.  
-🎯 Mi objetivo: dominar el ciclo completo de desarrollo y fortalecer mis habilidades en **hacking ético y seguridad ofensiva**.  
+<a href="README.es.md"><img src="assets/btn-es.svg" height="36" alt="Leer en español"></a>
 
----
+### Selected projects
 
-### 🛠️ Tecnologías y herramientas
+**[T.I Web App](https://github.com/TomasGonzalezRpo/T.I-Web-App-)**
 
-#### 💻 Desarrollo y programación
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,mysql,sqlite,git,github,vscode,linux" />
-</p>
+**[Sapzurro Booking Platform](https://github.com/TomasGonzalezRpo/sapzurro_booking_plataform)**<br>
+Platform for tourism in Sapzurro, Colombia · JavaScript
 
-#### 🔒 Ciberseguridad
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,bash" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-0033A0?style=for-the-badge&logo=metasploit&logoColor=white"/>
-</p>
+### How I think about code
 
----
-
-### 📈 Mis estadísticas de GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TomasGonzalezRpo&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TomasGonzalezRpo&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TomasGonzalezRpo&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-</p>
-
----
-
-### 🌐 Conéctate conmigo
-<p align="center">
-  <a href="https://www.linkedin.com/in/tom%C3%A1s-gonz%C3%A1lez-70030a277/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:tomasgonzarpo97@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-> *“Dominar la tecnología no es solo saber construir, sino saber proteger lo que construyes.”*
-
-<h4 align="center">⚙️ Aprendiendo. Creando. Protegiendo.</h4>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/patch-mobile.svg">
+  <img src="assets/patch.svg" width="100%" alt="SQL injection example. Vulnerable: the id is concatenated into the query. Fixed: the id is sent as a separate parameter.">
+</picture>
